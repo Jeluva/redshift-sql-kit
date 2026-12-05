@@ -1,0 +1,4 @@
+Order ID,Cliente,Fecha,Monto,Pais,Pagado
+1,Ana,2026-01-03,120.5,AR,true
+2,Beto,2026-01-04,80,UY,false
+3,Cami,2026-01-05,99.99,AR,true
